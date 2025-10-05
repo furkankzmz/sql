@@ -1,0 +1,22 @@
+# OS
+Thumbs.db
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Python virtualenv
+venv/
+env/
+
+# Mac
+.AppleDouble
+
+# Database / SQL editor
+*.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
