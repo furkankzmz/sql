@@ -67,9 +67,8 @@ Sipariş detaylarını saklar (id, siparis_id, urun_id, adet, fiyat)
 ### Kurulum
 1. `Create.sql` dosyasını SQL Server'da çalıştırın
 2. Tablolar otomatik oluşturulacak
-3. 
-4. Örnek veriler yüklenecek
-
+3. `SqlQuery.sql` dosyasından gerekli delete, update fonksonlarına erişebilirsiniz
+ 
 ## ER Diyagramı
 
 ![ER Diyagramı](ER.png)
